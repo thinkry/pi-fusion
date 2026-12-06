@@ -1,10 +1,10 @@
-# Spec Delta
+# fusion-judge Specification
 
 ## Purpose
 
-定义收敛阶段的行为：judge 用什么模型、看到什么输入、能做什么，以及它必须产出什么样的结果。
+定义融合收敛阶段的行为：judge 使用哪个模型、收到什么输入、可以用哪些工具核对事实，以及它必须产出什么样的结果。
 
-## ADDED Requirements
+## Requirements
 
 ### Requirement: Judge uses the main session model
 
