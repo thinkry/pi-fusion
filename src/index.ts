@@ -102,7 +102,7 @@ export default function fusionExtension(pi: ExtensionAPI) {
 				ctx.ui.setWidget(PROGRESS_KEY, progressLines(state));
 			};
 			draw();
-			const ticker = setInterval(draw, 500);
+			const ticker = setInterval(draw, 1000);
 
 			if (settings.log.enabled && shouldShowLogNotice(getAgentDir())) {
 				ctx.ui.notify("fusion 日志已开启：日志会包含工作区文件内容与联网抓取内容。", "warning");

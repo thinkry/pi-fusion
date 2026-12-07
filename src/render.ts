@@ -35,9 +35,9 @@ export interface ProgressState {
 export function progressLines(state: ProgressState): string[] {
 	const stage =
 		state.stage === "members"
-			? `融合中 ${state.done}/${state.total}`
+			? `并行推理 ${state.done}/${state.total}`
 			: state.stage === "judge"
-				? `收敛中（${state.done - state.dropped}/${state.total} 路可用）`
+				? `择优汇总（${state.done - state.dropped}/${state.total} 路可用）`
 				: `融合完成 ${state.done - state.dropped}/${state.total}`;
 	const parts = [stage, `${(state.elapsedMs / 1000).toFixed(1)}s`];
 	if (state.dropped > 0) parts.push(`丢弃 ${state.dropped}`);

@@ -70,9 +70,9 @@ test("summarizeBranches reports elapsed time and cost", () => {
 
 test("progressLines reports stage, elapsed time and dropped count", () => {
 	const members = progressLines({ done: 1, total: 3, dropped: 0, stage: "members", elapsedMs: 1500 });
-	assert.match(members[0] ?? "", /融合中 1\/3/);
+	assert.match(members[0] ?? "", /并行推理 1\/3/);
 	assert.match(members[0] ?? "", /1\.5s/);
 	const judge = progressLines({ done: 3, total: 3, dropped: 1, stage: "judge", elapsedMs: 4200 });
-	assert.match(judge[0] ?? "", /收敛中（2\/3 路可用）/);
+	assert.match(judge[0] ?? "", /择优汇总（2\/3 路可用）/);
 	assert.match(judge[0] ?? "", /丢弃 1/);
 });
